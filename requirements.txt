@@ -1,7 +1,3 @@
-openai
-anthropic
-python-dotenv
+strands-agents
 requests
-pandas
-langchain
-langgraph
+python-dotenv
